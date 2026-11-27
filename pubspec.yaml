@@ -1,0 +1,23 @@
+name: smart_image_prep_kit
+description: >-
+  Pure-Dart image resizer, EXIF orientation fixer, high-contrast B&W document
+  and receipt filter, and AI token-saver Base64 compressor for Flutter (EN/Bangla).
+version: 0.1.0
+repository: https://github.com/Keshab1997/smart_image_prep_kit
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+  flutter: '>=3.22.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  image: ^4.2.0
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
